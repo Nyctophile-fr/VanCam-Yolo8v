@@ -1,0 +1,18 @@
+# VanCam - Core Computer Vision & Image Processing
+opencv-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+
+# Deep Learning & YOLO Model Inference
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.216
+
+# Web Application & REST API Server
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart==0.0.34
+jinja2==3.1.6
+
+# Quality Assurance & Testing
+pytest==9.2.0
