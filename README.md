@@ -1,6 +1,3 @@
-[![RepoGraph Architecture](https://img.shields.io/badge/Architecture-RepoGraph-09090B?style=for-the-badge&logo=github)](https://repograph.embarko.app/?repo=expressjs%2Fexpress)
-
-
 # VanCam — Smart Object Dimension Measurement Using YOLO & OpenCV
 
 [![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
